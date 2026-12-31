@@ -1,0 +1,4 @@
+set -e
+blender -b -t 1 --factory-startup work/assembled.blend --python-exit-code 2 -P angles.py >work/angles.log 2>&1 || { tail -10 work/angles.log;exit 1; }
+for n in 25 49 73;do bash polish turn$n;done
+magick montage work/turn49-den.png work/turn25-den.png work/turn73-den.png -tile 3x1 -geometry +3+0 -background '#101317' -quality 95 ../../output/models/Thor-angles.jpg

@@ -1,0 +1,4 @@
+set -e
+export PYTHONPATH=""
+blender -b -t 2 ../work/north.blend --python-exit-code 2 -P action.py >/dev/shm/prayer/build.log 2>&1 || { tail -17 /dev/shm/prayer/build.log;exit 1; }
+tail -8 /dev/shm/prayer/build.log

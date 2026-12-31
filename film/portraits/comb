@@ -1,0 +1,5 @@
+set -e
+export PYTHONPATH=""
+blender -b -t 2 work/north.blend --python-exit-code 2 -P north_comb.py > work/comb.log 2>&1 || { tail -12 work/comb.log;exit 1; }
+mv work/combed.blend work/north.blend
+bash shoot revision 265,528,12,testcomb

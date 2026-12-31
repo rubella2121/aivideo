@@ -1,0 +1,5 @@
+set -e
+export PYTHONPATH="" OPENBLAS_NUM_THREADS=1
+blender -b -t 2 work/north.blend --python-exit-code 2 -P north_surface.py >work/surface.log 2>&1 || { tail -12 work/surface.log;exit 1; }
+bash polish clay
+bash polish wire

@@ -1,0 +1,16 @@
+file '/workspace/film/v4/clean-00.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/clean-01.mp4'
+duration 10.0
+file '/workspace/film/v4/clean-02.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/clean-03.mp4'
+duration 10.0
+file '/workspace/film/v4/clean-04.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/clean-05.mp4'
+duration 10.0
+file '/workspace/film/v4/clean-06.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/clean-07.mp4'
+duration 10.0

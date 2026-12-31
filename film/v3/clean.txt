@@ -1,0 +1,16 @@
+file 'reels/clean-00.mp4'
+duration 10.0
+file 'reels/clean-01.mp4'
+duration 10.0
+file 'reels/clean-02.mp4'
+duration 10.0
+file 'reels/clean-03.mp4'
+duration 10.0
+file 'reels/clean-04.mp4'
+duration 10.0
+file 'reels/clean-05.mp4'
+duration 10.0
+file 'reels/clean-06.mp4'
+duration 10.0
+file 'reels/clean-07.mp4'
+duration 10.0

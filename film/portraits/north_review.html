@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thor • The Last Verdict</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f3efe8;background:#111518;font:15px/1.5 system-ui,sans-serif}
+header,main,footer{max-width:1380px;margin:auto;padding:18px 4.3vw}
+header,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #363c40;font:18px Georgia,serif;letter-spacing:.15em}
+main{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(325px,1fr);gap:4vw;align-items:center;padding-top:26px;padding-bottom:26px}
+figure{margin:0;position:relative;display:flex;align-items:center;justify-content:center;background:#0b0d0f;min-height:56vh}
+figure img{display:block;max-width:100%;width:auto;max-height:77vh;cursor:zoom-in}
+#image{width:100%;aspect-ratio:4/5;object-fit:contain}
+small,label,.meta{font:600 11px/1.45 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#d7af83}
+h1{font:normal clamp(36px,4.8vw,66px)/1.08 Georgia;margin:10px 0 14px}p{color:#c5c9cb;max-width:34em;min-height:45px}
+button{border:1px solid #3a4044;background:#1b2024;color:#edece7;border-radius:2px;cursor:pointer;padding:10px 15px;font:inherit}button:focus-visible{outline:2px solid #daaa72;outline-offset:2px}button:hover{background:#292e30}
+.controls{margin:19px 0}.controls>span{color:#959fa4;font-size:13px}.controls button{font-size:19px;padding:4px 15px}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+nav button{text-align:left;position:relative;color:#c6ccd0;font-size:11px;overflow:hidden;padding:0;border:0;background:none}
+nav button span{display:block;margin:4px 0 2px;white-space:nowrap}
+nav img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;opacity:.64;border:2px solid transparent}
+nav button[aria-pressed=true] img{border:2px solid #daaa72;opacity:1}nav button[aria-pressed=true] span{color:#ecc79d}
+footer{border-top:1px solid #363c40;flex-wrap:wrap;color:#b2bcc4;font-size:12px}
+dialog{background:#090b0d;border:0;padding:0;max-width:98vw;max-height:98vh}
+dialog img{display:block;max-height:96vh;max-width:98vw;cursor:zoom-out}dialog::backdrop{background:#050609ee}
+@media(max-width:760px){header{font-size:14px}header small{font-size:9px}main{grid-template-columns:1fr;gap:16px;padding-top:15px}figure{min-height:0}#image{height:49vh;max-height:none}h1{font-size:30px;margin:4px 0 5px}p{margin:0;font-size:14px;min-height:0}.controls{margin:8px 0}nav{gap:5px}nav button{font-size:10px}footer{gap:6px}}
+.refBar{display:flex;gap:8px;align-items:center;margin:12px 0 0;flex-wrap:wrap}.refBar button{font-size:12px;padding:7px 14px}
+.refBar button[aria-pressed=true]{border-color:#d7af83;color:#e8c9a4}
+#ref{display:none;object-fit:contain;object-position:50% 0}
+body.compare main{grid-template-columns:minmax(0,2fr) minmax(300px,1fr);gap:2.4vw;max-width:1710px}
+body.compare #ref,body.compare #image{display:block;width:50%;max-height:75vh;object-position:50% 0}
+body.compare figure{align-items:flex-start;min-height:unset;background:#131516}
+@media(max-width:900px){body.compare main{grid-template-columns:1fr}body.compare #ref,body.compare #image{height:49vh;object-position:center}}
+</style></head>
+<body>
+<header><span>THE LAST VERDICT</span><small>Thor &nbsp; / &nbsp; Study 02</small></header>
+<main><figure><img id="ref" alt="Reference" tabindex="0"><img id="image" alt="" tabindex="0"></figure>
+<section><small id="frame"></small><h1></h1><p id="note"></p>
+<div class="refBar"><button id="concept" aria-pressed="false">Compare with concept</button><button id="previous" aria-pressed="false">Compare with original</button></div>
+<div class="controls"><button id="prev" aria-label="Previous view">←</button><span id="count"></span><button id="next" aria-label="Next view">→</button></div>
+<nav aria-label="Choose a view"></nav></section></main>
+<footer><span>Blender Cycles &nbsp; / &nbsp; Upper torso study</span><span>Use the arrow keys to browse. Select the main image to enlarge.</span></footer>
+<dialog aria-label="Enlarged render"><img alt=""></dialog>
+<script>
+const shots=DATA_HERE;
+const concept=ART_HERE;
+let at=0;
+const q=s=>document.querySelector(s);
+let refType='';
+function compare(kind){
+ refType=refType===kind?'':kind;
+ document.body.classList.toggle('compare',!!refType);
+ for(const key of ['concept','previous'])q('#'+key).setAttribute('aria-pressed',refType===key);
+ if(refType){
+   q('#ref').src=refType==='concept'?concept:shots[2].src;
+   q('#ref').alt=refType==='concept'?'Original storm concept illustration':'Previous Blender model';
+ }
+}
+for(const key of ['concept','previous'])q('#'+key).onclick=()=>compare(key);
+q('#ref').onclick=()=>{q('dialog img').src=q('#ref').src;q('dialog img').alt=q('#ref').alt;q('dialog').showModal()};
+function show(i){
+ at=(i+shots.length)%shots.length;
+ const m=shots[at];
+ q('#image').src=m.src;q('#image').alt=m.title;
+ q('h1').textContent=m.title;q('#frame').textContent=m.frame;q('#note').textContent=m.note;
+ q('#count').textContent=String(at+1).padStart(2,'0')+'    /    '+shots.length;
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',j===at));
+ if(q('dialog').open){q('dialog img').src=m.src;q('dialog img').alt=m.title}
+}
+shots.forEach((m,j)=>{
+ const b=document.createElement('button');b.title=m.title;
+ let img=document.createElement('img');img.alt='';img.src=m.src;
+ const desc=document.createElement('span');desc.textContent=m.name;
+ b.append(img,desc);b.onclick=()=>show(j);q('nav').append(b)
+});
+q('#prev').onclick=()=>show(at-1);q('#next').onclick=()=>show(at+1);
+q('#image').onclick=()=>{q('dialog').showModal();show(at)};
+q('dialog').onclick=()=>q('dialog').close();
+document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowLeft')show(at-1);
+ if(e.key==='ArrowRight')show(at+1);
+ if(e.key==='Enter'&&[q('#image'),q('#ref')].includes(document.activeElement))document.activeElement.click()
+});
+let start;
+q('figure').addEventListener('touchstart',e=>{start=e.touches[0].clientX},{passive:true});
+q('figure').addEventListener('touchend',e=>{let dx=start-e.changedTouches[0].clientX;if(Math.abs(dx)>38)show(at-Math.sign(dx))},{passive:true});
+show(0);
+</script></body></html>

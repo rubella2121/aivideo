@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="utf-8">
+<title>The Last Verdict · Model review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e1116;color:#f5f0e8;font:16px/1.5 system-ui,sans-serif}header,main,footer{max-width:1320px;margin:auto;padding:0 5vw}
+header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:22px;padding-bottom:22px}header{border-bottom:1px solid #303641}
+b,small{letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:#deb585}b{color:#eee;font-weight:600}h1{font:normal clamp(38px,5vw,76px)/1 Georgia;margin:20px 0 0}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin-top:32px}
+figure{margin:0;position:relative;text-align:center;background:#171b21;overflow:hidden}
+figure img{width:100%;max-height:73vh;aspect-ratio:4/5;object-fit:contain;vertical-align:middle;cursor:zoom-in}
+nav{display:flex;gap:8px;margin:23px 0}button{display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:none;padding:0;color:#c5c5c6;font-size:11px;cursor:pointer;width:19%}button img{width:100%;aspect-ratio:4/5;object-fit:cover;opacity:.64;border-bottom:3px solid transparent}button[aria-pressed=true] img{border-color:#ecbc81;opacity:1}
+p{color:#bac1cb;max-width:37em;font-size:15px}a{color:#f0c790;text-decoration:none}a:hover{text-decoration:underline}.dl{display:inline-block;background:#f2c58d;color:#1d1511;font-weight:600;padding:12px 15px;border-radius:4px;font-size:14px;margin:9px 10px 7px 0}.status{font-size:12px;letter-spacing:.02em;color:#b3c2cf}footer{border-top:1px solid #34393f;margin-top:28px;font-size:13px}#zoom{background:#090a0e;border:0;padding:0;max-height:97vh;max-width:96vw;cursor:zoom-out}#zoom img{display:block;max-width:96vw;max-height:97vh}#zoom::backdrop{background:#020206e9}[hidden]{display:none}
+@media(max-width:720px){main{grid-template-columns:1fr;gap:16px;margin-top:14px}figure img{max-height:48vh}header{padding:16px 5vw}h1{margin-top:7px}p{margin:8px 0}nav{margin:12px 0}footer{margin-top:14px}}
+</style>
+<header><b>THE LAST VERDICT</b><span class="status">Blender 4.3 · Character review</span></header>
+<main><figure><img id="hero" alt="" tabindex="0"></figure><section><small id="index"></small><h1></h1><p id="desc"></p>
+<nav aria-label="Choose a character"></nav>
+<a class="dl" id="blend" download>Download Blender model ↓</a> <a id="portrait" download>Save portrait</a>
+<p class="status" id="caption"></p>
+<p>Open the downloaded file in Blender. Press F12 to render. Use the middle mouse button to orbit the bust.</p></section></main>
+<footer><span>Head and shoulder studies · Unrigged</span><a id="studio" href="The-Last-Verdict-Cast.blend" hidden download>Open all five in one Blender file ↓</a><a id="pack" href="The-Last-Verdict-Models.zip" hidden download>Download the set ↓</a></footer>
+<dialog id="zoom"><img alt=""></dialog>
+<script>
+const q=s=>document.querySelector(s),list=['Thor','Soldier','Mara','Mechanic','First-Judge'],title=['Thor','The Soldier','Mara','The Mechanic','The First Judge'],desc=['Storm light catches the copper in his beard and the metal bands around the braid.','A scar crosses his brow. The red wool scarf carries the battlefield color into the court.','Silver hair frames the gold marks under her eyes and along her chin.','Worn yellow ear protection, carbon dust and heavy canvas tie her to the resurrection hall.','Gold staples cross the fractures of a cast face. The orbital rings sit behind the head.']
+let current=0,cache={}
+function show(i){current=(i+list.length)%list.length;let k=list[current];q('#hero').src=k+'.png?v='+cache[k];q('h1').textContent=title[current];q('#hero').alt=title[current];q('#index').textContent='0'+(current+1)+' / 05     ·     Cycles portrait';q('#desc').textContent=desc[current];q('#blend').href=k+'.blend';q('#portrait').href=k+'.png';q('#caption').textContent=(cache[k]==='proof'?'Lighting test · Full render in progress':'Rendered portrait')+' · Click the portrait to enlarge';document.querySelectorAll('button').forEach((x,j)=>x.setAttribute('aria-pressed',i===j||current===j))}
+list.forEach((x,j)=>{let b=document.createElement('button');b.innerHTML='<img alt=""><span>'+x.replace('First-','')+'</span>';b.onclick=()=>show(j);q('nav').append(b)})
+async function update(){let s=await (await fetch('progress')).json();let redraw=cache[list[current]]!==s[list[current]];document.querySelectorAll('button img').forEach((x,j)=>{let k=list[j];if(cache[k]!==s[k])x.src=k+'.png?v='+s[k]});cache=s;if(redraw)show(current);q('#studio').hidden=!s.studio;q('#pack').hidden=!s.zip}
+q('#hero').onclick=()=>{q('#zoom img').src=q('#hero').src;q('#zoom').showModal()};q('#zoom').onclick=()=>q('#zoom').close()
+onkeydown=e=>{if(q('#zoom').open)return;if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1);if(e.key==='Enter'&&document.activeElement===q('#hero'))q('#hero').click()}
+update();setInterval(update,8000)
+</script></html>

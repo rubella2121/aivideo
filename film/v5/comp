@@ -1,0 +1,2 @@
+set -e
+g++ -std=gnu++17 -O2 -fno-inline-functions -fno-inline-functions-called-once -ffast-math -march=native -Wno-narrowing $1.cpp -o $1

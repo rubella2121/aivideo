@@ -1,0 +1,4 @@
+set -e
+export PYTHONPATH=""
+blender -b -t 2 --factory-startup --python-exit-code 2 -P make.py -- "$@" >work/$4.log 2>&1 || { tail -22 work/$4.log;exit 1; }
+tail -6 work/$4.log

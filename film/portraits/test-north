@@ -1,0 +1,5 @@
+set -e
+export PYTHONPATH="" OPENBLAS_NUM_THREADS=1
+blender -b -t 2 --factory-startup --python-exit-code 2 -P north_render.py -- 0 "$@" >work/$3.log 2>&1 || { tail -n 14 work/$3.log;exit 1; }
+tail -4 work/$3.log
+if [ "$4" -lt 4 ];then bash polish "$3";fi

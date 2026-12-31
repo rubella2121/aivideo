@@ -1,0 +1,16 @@
+file 'reels/sub-00.mp4'
+duration 10.0
+file 'reels/sub-01.mp4'
+duration 10.0
+file 'reels/sub-02.mp4'
+duration 10.0
+file 'reels/sub-03.mp4'
+duration 10.0
+file 'reels/sub-04.mp4'
+duration 10.0
+file 'reels/sub-05.mp4'
+duration 10.0
+file 'reels/sub-06.mp4'
+duration 10.0
+file 'reels/sub-07.mp4'
+duration 10.0

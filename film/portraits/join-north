@@ -1,0 +1,10 @@
+set -e
+export PYTHONPATH=/workspace/film/pkg
+for ix in "$@";do
+ python3 north_tiles.py "$ix"
+ a=work/joint
+ magick "$a.png" -depth 32 -endian LSB "$a.pfm"
+ work/oidn-*/bin/oidnDenoise --ldr "$a.pfm" --srgb --alb "$a-a.pfm" --nrm "$a-n.pfm" --threads 2 -o "$a-out.pfm" >"work/denoisetile$ix.log"
+ magick "$a-out.pfm" -set colorspace sRGB "$a.png" -compose blend -define compose:args=5,95 -composite -unsharp 0x0.86+0.57+0.014 -depth 8 "work/v$ix-den.png"
+ rm "$a.pfm" "$a-out.pfm" "$a-a.pfm" "$a-n.pfm" "$a.png"
+done

@@ -1,0 +1,10 @@
+set -e
+export OPENBLAS_NUM_THREADS=1 PYTHONPATH=""
+python3 north_sheet.py
+python3 north_sheet.py craft
+blender -b -t 2 work/north.blend --python-exit-code 2 -P north_gallery.py >work/full.log 2>&1 || { tail -10 work/full.log;exit 1; }
+blender -b -t 2 work/full.blend --disable-autoexec --python-exit-code 2 -P north_verify.py >work/full-verify.log 2>&1 || { tail -20 work/full-verify.log;exit 1; }
+tail -n 6 work/full-verify.log
+mv work/full.blend ../../output/thor/Thor-Study-02.blend
+python3 north_deliver.py
+node north_ui_test.cjs ../../output/thor/Thor-Review.html

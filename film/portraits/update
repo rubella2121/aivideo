@@ -1,0 +1,5 @@
+set -e
+name=$5
+bash do "$1" "$2" "$3" "update$1" 2 "$4"
+bash polish "update$1"
+cp "work/update$1-den.png" "../../output/models/$name.png"

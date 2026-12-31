@@ -1,0 +1,11 @@
+dial(ctl,'Storm',1.,0,1)
+exec((base/'north_weather.py').read_text())
+ctl['Gaze vertical']=-5.6;ctl['Gaze horizontal']=-7.;ctl['Wind']=1.;ctl['Storm']=1.;ctl['Rain']=.74;ctl.update_tag()
+link_value(l1.data,'energy',ctl,'Storm',-247,875)
+link_value(l2.data,'energy',ctl,'Storm',-82,285)
+link_value(l3.data,'energy',ctl,'Storm',255,877)
+link_value(l4.data,'energy',ctl,'Storm',-217,754)
+link_value(l5.data,'energy',ctl,'Storm',5,25)
+sc.camera=heroCam
+if stage==3:portrait(tag)
+else:exec((base/'north_pack.py').read_text())

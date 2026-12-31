@@ -1,0 +1,2 @@
+set -e -o pipefail
+./$1 $2 $3 $4 | ffmpeg -loglevel error -nostdin -y -f rawvideo -s $2x$(($2*16/9)) -r 24 -pix_fmt rgb24 -i - -vf scale=out_color_matrix=bt709 -colorspace bt709 -color_trc bt709 -color_primaries bt709 -threads 1 -c:v libx264 -crf 13 -preset ultrafast -pix_fmt yuv420p "$5".mp4

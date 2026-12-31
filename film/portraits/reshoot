@@ -1,0 +1,5 @@
+set -e
+export PYTHONPATH="" OPENBLAS_NUM_THREADS=1
+blender -b -t 2 work/north.blend --python-exit-code 2 -P north_views.py -- 1,936,18,tile0 217,448,10,tile9 169,488,13,tile7 25,344,8,tile1 49,296,7,tile2 73,296,7,tile3 97,296,7,tile4 121,296,6,tile5 145,296,6,tile6 >work/north-regions.log 2>&1 || { tail -12 work/north-regions.log;exit 1; }
+bash join-north 0 1 2 3 4 5 6 7 9
+cp work/testcomb-den.png work/v11-den.png

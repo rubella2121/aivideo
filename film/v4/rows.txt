@@ -1,0 +1,19 @@
+ # Parallel outer galleries, seen beyond the moving row in the foreground.
+ for j in reversed(range(-4,23)):
+  Z=355*(j+.685*travel)
+  if Z<-450:continue
+  for sign in [-1,1]:
+   for aisle in (461,761,1030):
+    y=np.linspace(449,781,27)[:,None]
+    a=np.linspace(-1.46,1.46,15)
+    x=282+sign*(aisle+53*np.sin(a))
+    z=Z-52*np.cos(a)
+    pos=project(xyz(x,y,z))
+    if np.min(pos[:,:,0])>W or np.max(pos[:,:,0])<0:continue
+    uv=xyz((463+46*np.sin(a))*941/565,y*1672/1003)
+    fog=.76*(1-1/(1+.0008*max(0,Z)))
+    lit=S((p-.44+.055*j-.045*sign)/.08) if not iswalk else 1
+    tone=xyz((.52+.38*lit)*(1-fog)+0*x,215*fog+0*y,(-58*fog)+0*y)
+    st.r.draw(pos,uv,tone)
+    if j<6:
+     glow(282+sign*(aisle-14),474,Z-51,6,8,(32,71,217))

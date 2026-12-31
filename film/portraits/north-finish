@@ -1,0 +1,6 @@
+set -e
+while [ ! -f work/v4-den.png ];do sleep 3;done
+bash shoot final-coast 1,936,18,v0
+cp work/v0-den.png ../../output/thor/Thor-Storm.png
+bash shoot final-detail 265,592,14,v11 169,488,13,v7 193,432,9,v8 217,448,10,v9 241,448,10,v10
+bash surface

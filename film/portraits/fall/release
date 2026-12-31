@@ -1,0 +1,9 @@
+set -eu
+dir=../../../output/prayer
+mkdir -p "$dir"
+cp dialogue.srt "$dir"/Thor.en.srt
+for variant in Thor Thor-Subtitled;do
+ filt='scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1'
+ if [ "$variant" = Thor-Subtitled ];then filt="$filt,ass=subtitle.ass";fi
+ ffmpeg -hide_banner -nostdin -loglevel error -y -threads 2 -framerate 24 -i /dev/shm/prayer/shot%d.ppm -i ../work/fall/Soundtrack.wav -map 0:v -map 1:a -filter_threads 2 -vf "$filt" -c:v libx264 -profile:v high -level:v 4.1 -pix_fmt yuv420p -colorspace bt709 -color_trc bt709 -color_primaries bt709 -threads:v 2 -preset veryfast -crf 15 -maxrate 26M -bufsize 36M -g 48 -force_key_frames 2,4.625,7.25 -c:a aac -b:a 256k -ar 48000 -movflags +faststart -metadata title='The Last Verdict • I Heard Your Prayer' -metadata:s:a:0 language=eng "$dir/$variant.mp4"
+done

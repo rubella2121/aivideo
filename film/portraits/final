@@ -1,0 +1,4 @@
+set -e
+bash do "$1" "$2" "$3" "cast$1" 2 "$4"
+bash polish "cast$1"
+cp "work/cast$1-den.png" "../../output/models/$5.png"

@@ -1,0 +1,10 @@
+file 'cleana.mp4'
+duration 16.916666667
+file 'cleanb.mp4'
+duration 19.041666667
+file 'cleanc.mp4'
+duration 21.666666667
+file 'cleand.mp4'
+duration 13.791666667
+file 'cleane.mp4'
+duration 18.583333333

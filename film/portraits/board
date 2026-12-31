@@ -1,0 +1,32 @@
+set -e
+m=../../output/models
+u=work/cast-sheet
+mkdir -p "$u"
+serif=/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf
+sans=/usr/share/fonts/truetype/open-sans/OpenSans-Regular.ttf
+sbd=/usr/share/fonts/truetype/open-sans/OpenSans-Semibold.ttf
+c='#11141a'
+g='#e0b479'
+h='#f1eae2'
+card() {
+ local src=$1 title=$2 credit=$3 id=$4 width=$5 high=$6
+ magick "$m/$src.png" -resize "${width}x${high}^" -gravity North -extent "${width}x${high}" +repage \
+   -gravity South -background "$c" -splice 0x128 -gravity NorthWest \
+   -fill "$h" -font "$serif" -pointsize 41 -annotate "+1+$((high+11))" "$title" \
+   -fill "$g" -font "$sans" -kerning 3 -pointsize 15 -annotate "+3+$((high+79))" "$credit" \
+   -gravity NorthEast -font "$sans" -pointsize 17 -kerning 1 -annotate "+3+$((high+33))" "$id" "$u/$src.png"
+}
+card Thor 'Thor' 'GOD OF THUNDER' 01 742 815
+card Soldier 'The Soldier' 'HUMAN CHAMPION' 02 742 815
+card Mara 'Mara' 'KEEPER OF THE DEAD' 03 488 602
+card Mechanic 'The Mechanic' 'RESURRECTION HALL' 04 488 602
+card First-Judge 'The First Judge' 'COURT OF THE GODS' 05 488 602
+magick -size 1620x1975 xc:"$c" -fill "$h" -font "$serif" -kerning 5 -pointsize 60 -annotate +58+106 'THE LAST VERDICT' \
+  -fill "$g" -font "$sans" -pointsize 20 -kerning 5 -gravity NorthEast -annotate +60+80 'CHARACTER STUDIES' \
+  -stroke '#715c48' -strokewidth 1 -draw 'line 58,145 1562,145' -gravity NorthWest \
+  "$u/Thor.png" -geometry +58+185 -composite "$u/Soldier.png" -geometry +820+185 -composite \
+  "$u/Mara.png" -geometry +58+1145 -composite "$u/Mechanic.png" -geometry +566+1145 -composite "$u/First-Judge.png" -geometry +1074+1145 -composite \
+  -stroke '#715c48' -draw 'line 58,1881 1562,1881' +stroke \
+  -fill '#a3aab5' -kerning 2 -pointsize 17 -annotate +58+1932 '01    /    LET ME STAY DEAD' -gravity NorthEast -annotate +58+1909 'BLENDER   /   CYCLES' \
+  -sampling-factor 4:4:4 -quality 95 "$m/Cast.jpg"
+magick "$m/Cast.jpg" -resize 720x work/board.jpg

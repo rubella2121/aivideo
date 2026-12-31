@@ -1,0 +1,16 @@
+file '/workspace/film/v4/sub-00.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/sub-01.mp4'
+duration 10.0
+file '/workspace/film/v4/sub-02.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/sub-03.mp4'
+duration 10.0
+file '/workspace/film/v4/sub-04.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/sub-05.mp4'
+duration 10.0
+file '/workspace/film/v4/sub-06.mp4'
+duration 10.0
+file '/workspace/film/v3/reels/sub-07.mp4'
+duration 10.0

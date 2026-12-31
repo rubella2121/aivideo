@@ -1,0 +1,10 @@
+set -e
+k=$1
+shift
+export OPENBLAS_NUM_THREADS=1 PYTHONPATH=""
+blender -b -t 2 work/north.blend --python-exit-code 2 -P north_views.py -- "$@" >work/$k.log 2>&1 || { tail -n 14 work/$k.log; exit 2; }
+grep -E '^VALIDATED|^PRESET|^DONE|^Time:' work/$k.log
+for spec in "$@";do
+ name=$(echo "$spec" | cut -d, -f4)
+ bash polish "$name"
+done

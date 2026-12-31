@@ -1,0 +1,5 @@
+set -e
+bash run pickup 576 134 176 walkin
+bash run pickup 576 284 314 cutters
+if [ ! -e originalA.mp4 ]; then cp a.mp4 originalA.mp4; fi
+ffmpeg -v error -threads 1 -i originalA.mp4 -i walkin.mp4 -i cutters.mp4 -filter_complex_threads 1 -filter_complex '[0:v]split=3[a][b][c];[a]trim=end_frame=134,setpts=PTS-STARTPTS[h];[b]trim=start_frame=176:end_frame=284,setpts=PTS-STARTPTS[i];[c]trim=start_frame=314,setpts=PTS-STARTPTS[j];[h][1:v][i][2:v][j]concat=n=5:v=1:a=0,settb=1/12288,setpts=N*512[out]' -map '[out]' -r 24 -threads 1 -c:v libx264 -preset ultrafast -crf 10 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -y a.mp4

@@ -1,0 +1,9 @@
+set -eu
+mkdir -p build/episode/frames
+i=0
+for path in /workspace/generated_images/exec-1cda1562-d473-470e-bda4-6ade472f19e2.png /workspace/generated_images/exec-6c5b93b7-1f56-424f-9ad4-b18c01822e01.png /workspace/generated_images/exec-2d78c07e-838d-4224-8182-48ff0c22f3ad.png /workspace/generated_images/exec-db7b70f9-d6ab-4eee-beba-fbcc12ab03af.png;do
+ for y in 0 1;do for x in 0 1;do
+ i=$((i+1))
+ ffmpeg -loglevel error -y -i "$path" -vf "crop=iw/2-10:ih/2-10:iw/2*$x+5:ih/2*$y+5" -frames:v 1 -q:v 1 -pix_fmt yuvj444p build/episode/frames/$(printf '%02d' $i).jpg
+ done;done
+done

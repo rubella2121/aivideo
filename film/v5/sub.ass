@@ -1,0 +1,97 @@
+[Script Info]
+Title: The Last Verdict
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name,Fontname, Fontsize,PrimaryColour, SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Caption,Open Sans,61,&H00FBFCFF,&H00FFFFFF,&H60060508,&H85000000,-1,0,0,0,100,100,0,0,1,2.3,2,5,0,0,0,1
+Style: Name,Noto Serif,116,&H00ECF7FF,&H00FFFFFF,&H70030306,&H90000000,0,0,0,0,100,100,12,0,1,1.2,1,5,0,0,0,1
+Style: Title,Open Sans,34,&H0093D2FD,&H00FFFFFF,&H70040406,&H90000000,-1,0,0,0,100,100,7,0,1,0,1,5,0,0,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:19.44,0:00:21.18,Name,,0,0,0,,{\an5\move(540,1085,540,1068,0,560)\fs79\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\1a&HFF&\bord17\blur24\3a&H10&\shad0}THE FIRST JUDGE
+Dialogue: 2,0:00:19.44,0:00:21.18,Name,,0,0,0,,{\an5\move(540,1085,540,1068,0,560)\fs79\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\blur1}THE FIRST JUDGE
+Dialogue: 0,0:00:19.44,0:00:21.18,Title,,0,0,0,,{\an5\move(540,1150,540,1133,0,560)\fs36\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\1a&HFF&\bord17\blur24\3a&H10&\shad0}COURT OF THREE
+Dialogue: 2,0:00:19.44,0:00:21.18,Title,,0,0,0,,{\an5\move(540,1150,540,1133,0,560)\fs36\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\blur1}COURT OF THREE
+Dialogue: 0,0:00:49.83,0:00:51.63,Name,,0,0,0,,{\an5\move(540,1102,540,1085,0,560)\fs112\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\1a&HFF&\bord17\blur24\3a&H10&\shad0}MARA
+Dialogue: 2,0:00:49.83,0:00:51.63,Name,,0,0,0,,{\an5\move(540,1102,540,1085,0,560)\fs112\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\blur1}MARA
+Dialogue: 0,0:00:49.83,0:00:51.63,Title,,0,0,0,,{\an5\move(540,1185,540,1168,0,560)\fs36\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\1a&HFF&\bord17\blur24\3a&H10&\shad0}KEEPER OF THE DEAD
+Dialogue: 2,0:00:49.83,0:00:51.63,Title,,0,0,0,,{\an5\move(540,1185,540,1168,0,560)\fs36\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\blur1}KEEPER OF THE DEAD
+Dialogue: 0,0:01:11.66,0:01:13.48,Name,,0,0,0,,{\an5\move(540,1147,540,1130,0,560)\fs129\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\1a&HFF&\bord17\blur24\3a&H10&\shad0}THOR
+Dialogue: 2,0:01:11.66,0:01:13.48,Name,,0,0,0,,{\an5\move(540,1147,540,1130,0,560)\fs129\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\blur1}THOR
+Dialogue: 0,0:01:11.66,0:01:13.48,Title,,0,0,0,,{\an5\move(540,1239,540,1222,0,560)\fs36\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\1a&HFF&\bord17\blur24\3a&H10&\shad0}FIRST SEAL   /   GOD OF THUNDER
+Dialogue: 2,0:01:11.66,0:01:13.48,Title,,0,0,0,,{\an5\move(540,1239,540,1222,0,560)\fs36\fad(165,170)\fscx94\fscy94\t(0,800,\fscx100\fscy100)\blur1}FIRST SEAL   /   GOD OF THUNDER
+Dialogue: 1,0:01:28.61,0:01:30.00,Name,,0,0,0,,{\an5\pos(540,901)\fs86\fsp6\fad(35,80)\blur0.5\bord0\shad0\t(0,1370,\fsp11)}THE LAST VERDICT
+Dialogue: 1,0:01:28.72,0:01:30.00,Title,,0,0,0,,{\an5\pos(540,1015)\fad(160,85)\shad0\fs34\fsp5}01    /    LET ME STAY DEAD
+Dialogue: 3,0:00:00.31,0:00:02.64,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}I died twelve times\Nin that war.
+Dialogue: 4,0:00:00.31,0:00:02.64,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}I died twelve times\Nin that war.
+Dialogue: 3,0:00:02.86,0:00:05.33,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Every time the army\Nrang that bell,
+Dialogue: 4,0:00:02.86,0:00:05.33,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Every time the army\Nrang that bell,
+Dialogue: 3,0:00:05.69,0:00:07.38,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}I woke up back at the front.
+Dialogue: 4,0:00:05.69,0:00:07.38,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}I woke up back at the front.
+Dialogue: 3,0:00:07.76,0:00:08.62,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Please.
+Dialogue: 4,0:00:07.76,0:00:08.62,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Please.
+Dialogue: 3,0:00:08.88,0:00:10.70,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Let me stay dead.
+Dialogue: 4,0:00:08.88,0:00:10.70,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Let me stay dead.
+Dialogue: 3,0:00:12.14,0:00:13.64,Caption,,0,0,0,,{\an5\pos(540,1380)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}She cut the wire.
+Dialogue: 4,0:00:12.14,0:00:13.64,Caption,,0,0,0,,{\an5\pos(540,1380)\fad(50,70)\blur0.65}She cut the wire.
+Dialogue: 3,0:00:14.08,0:00:16.72,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}She didn’t even know my name.
+Dialogue: 4,0:00:14.08,0:00:16.72,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}She didn’t even know my name.
+Dialogue: 3,0:00:17.03,0:00:18.63,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}When I opened my eyes,
+Dialogue: 4,0:00:17.03,0:00:18.63,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}When I opened my eyes,
+Dialogue: 3,0:00:18.74,0:00:21.17,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}the gods were putting\Nhumanity on trial.
+Dialogue: 4,0:00:18.74,0:00:21.17,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}the gods were putting\Nhumanity on trial.
+Dialogue: 3,0:00:21.38,0:00:23.69,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}They sent the dead\Nback to war.
+Dialogue: 4,0:00:21.38,0:00:23.69,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}They sent the dead\Nback to war.
+Dialogue: 3,0:00:24.13,0:00:26.10,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}We burned their machine.
+Dialogue: 4,0:00:24.13,0:00:26.10,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}We burned their machine.
+Dialogue: 3,0:00:26.44,0:00:28.60,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}They built a thousand more.
+Dialogue: 4,0:00:26.44,0:00:28.60,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}They built a thousand more.
+Dialogue: 3,0:00:28.95,0:00:30.12,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}At dawn,
+Dialogue: 4,0:00:28.95,0:00:30.12,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}At dawn,
+Dialogue: 3,0:00:30.16,0:00:32.27,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}every human heart stops.
+Dialogue: 4,0:00:30.16,0:00:32.27,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}every human heart stops.
+Dialogue: 3,0:00:32.74,0:00:33.95,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Even hers?
+Dialogue: 4,0:00:32.74,0:00:33.95,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Even hers?
+Dialogue: 3,0:00:34.45,0:00:35.77,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Even hers.
+Dialogue: 4,0:00:34.45,0:00:35.77,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Even hers.
+Dialogue: 3,0:00:36.11,0:00:39.33,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}But the gods had sworn an oath.
+Dialogue: 4,0:00:36.11,0:00:39.33,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}But the gods had sworn an oath.
+Dialogue: 3,0:00:39.75,0:00:42.81,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}If one of us challenged\Nthe verdict,
+Dialogue: 4,0:00:39.75,0:00:42.81,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}If one of us challenged\Nthe verdict,
+Dialogue: 3,0:00:43.03,0:00:45.59,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}they had to fight us\Nthemselves.
+Dialogue: 4,0:00:43.03,0:00:45.59,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}they had to fight us\Nthemselves.
+Dialogue: 3,0:00:46.29,0:00:49.10,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Only the dead\Nmay challenge us.
+Dialogue: 4,0:00:46.29,0:00:49.10,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Only the dead\Nmay challenge us.
+Dialogue: 3,0:00:49.86,0:00:51.57,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Then look them in the eye.
+Dialogue: 4,0:00:49.86,0:00:51.57,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Then look them in the eye.
+Dialogue: 3,0:00:52.03,0:00:53.57,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Three duels.
+Dialogue: 4,0:00:52.03,0:00:53.57,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Three duels.
+Dialogue: 3,0:00:53.69,0:00:55.70,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Defeat us all by dawn,
+Dialogue: 4,0:00:53.69,0:00:55.70,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Defeat us all by dawn,
+Dialogue: 3,0:00:55.86,0:00:57.64,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}and humanity lives.
+Dialogue: 4,0:00:55.86,0:00:57.64,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}and humanity lives.
+Dialogue: 3,0:00:57.87,0:01:00.92,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Only Mara could give the dead\Ntheir bodies back.
+Dialogue: 4,0:00:57.87,0:01:00.92,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}Only Mara could give the dead\Ntheir bodies back.
+Dialogue: 3,0:01:01.25,0:01:04.28,Caption,,0,0,0,,{\an5\pos(540,1380)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}Who will fight for the living?
+Dialogue: 4,0:01:01.25,0:01:04.28,Caption,,0,0,0,,{\an5\pos(540,1380)\fad(50,70)\blur0.65}Who will fight for the living?
+Dialogue: 3,0:01:05.34,0:01:07.77,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}You begged to stay dead.
+Dialogue: 4,0:01:05.34,0:01:07.77,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}You begged to stay dead.
+Dialogue: 3,0:01:08.37,0:01:09.64,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}This time,
+Dialogue: 4,0:01:08.37,0:01:09.64,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}This time,
+Dialogue: 3,0:01:09.71,0:01:10.83,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}you asked.
+Dialogue: 4,0:01:09.71,0:01:10.83,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}you asked.
+Dialogue: 3,0:01:11.40,0:01:13.82,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}My first opponent was Thor.
+Dialogue: 4,0:01:11.40,0:01:13.82,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}My first opponent was Thor.
+Dialogue: 3,0:01:14.55,0:01:16.84,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}I heard your prayer.
+Dialogue: 4,0:01:14.55,0:01:16.84,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}I heard your prayer.
+Dialogue: 3,0:01:17.34,0:01:19.00,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}So did she.
+Dialogue: 4,0:01:17.34,0:01:19.00,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}So did she.
+Dialogue: 3,0:01:23.00,0:01:25.44,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}That bell only calls the dead.
+Dialogue: 4,0:01:23.00,0:01:25.44,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}That bell only calls the dead.
+Dialogue: 3,0:01:26.08,0:01:28.42,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\bord9\blur12\1a&HFF&\3a&H40&\shad0}So why did he answer?
+Dialogue: 4,0:01:26.08,0:01:28.42,Caption,,0,0,0,,{\an5\pos(540,1440)\fad(50,70)\blur0.65}So why did he answer?
