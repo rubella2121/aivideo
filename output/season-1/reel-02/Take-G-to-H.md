@@ -27,3 +27,16 @@ Keep the upper part of the supplied take H still. The two bands on the hammer an
 For H_ARCH, select Image, portrait 9:16, one output. Use [the arena](../references/fight-01/arena_ref.png), [the bell](../references/fight-01/bell_ref.png) and [the occupied gallery](../references/fight-01/thrones_ref.png), in that order. Paste [the arena prompt](prompts/H-Arch-still.txt). The gallery reference governs seat occupancy. The empty throne is nearest the arch. Keep the bell on axis, the crowd on the left and the gallery on the right.
 
 The current two-shot faces the men. The arena view looks past their shoulders. Let both men turn away toward the arena before the camera passes between them. Keep the backs of their shoulders at the lower corners for the handoff to take I. If the wall changes shape in plain sight, a cut on the turn is preferable.
+
+## Approved H_ARCH · 34.00–40.00
+
+The portrait keeps the rim notch on the viewer’s right, three floor tracks and the empty chair beside the arch. Only part of the gallery is visible. Let I turn toward the seats and use J for the full row. Keep the bell quiet until the next shot.
+
+In Flow Video → Frames, select Omni Flash 1.2, portrait 9:16, six seconds, one output. Start with the supplied H_RELEASE two-shot and end on the supplied H_ARCH bell view. Paste [the six-second prompt](prompts/H-Video.txt). Neither performer speaks on camera.
+
+| Reel time | Picture and edit cues |
+| --- | --- |
+| 34.00–35.00 | Cut on the Judge’s “Now.” The warrior looks up. Frame above the Soldier’s wrist chain in the edit. |
+| 35.00–36.50 | The hammer withdraws as the Judge finishes “the gods stand trial, too.” |
+| 36.50–37.60 | They turn toward the arena. The Soldier begins “For a second, we were on the same side” at 37.04. Carry the rain across the shoulder cut. |
+| 37.60–40.00 | Reveal the bell behind the two men. The floor stays empty. Save the last clean video frame as H_OUT for I. |

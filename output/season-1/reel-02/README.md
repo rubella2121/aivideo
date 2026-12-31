@@ -435,18 +435,24 @@ Check   The three tracks are seams in the floor. Reject upright hoops, extra bel
 Start  H_RELEASE.png   →   End  H_ARCH.png
 
 ~~~text
-Vertical 9:16, natural 24 fps cadence. One continuous live-action dark-fantasy shot. Use the supplied frame composition, real weight, skin texture and motivated light. Cold storm light, restrained bronze reflections, rain drifting down toward screen right, subtle natural grain. No titles, score, music, transition effects, automatic fade or cuts.
+Six seconds, vertical 9:16, natural live-action motion. Start on the supplied two men. End on the supplied bell and arena. Keep the soldier on screen left and the taller warrior on screen right throughout. Cold rain, wet iron, amber firelight.
 
-Return to these same two men, now looking up. Start low by the hammer at the Soldier’s cheek. On the judgment the warrior slowly lifts his right-hand hammer UP and away to camera right. The head clears the other man’s cheek and stays in his grip. He takes a protective half step to face the dais beside the Soldier. The Soldier flinches late. Their shoulders turn the same way for the first time. Drift forward between the dark edges of their shoulders to the central bell arch and wet arena beyond. The stone arena has been here all along.
+0–1.0 s. Move in slightly toward their faces. The soldier in the dark red scarf is already looking up. The copper-haired warrior follows his gaze. His jaw relaxes. Both listen in silence.
 
-Location sound only. Glove against leather, metal plates settling, a heavy boot through shallow water. No speech.
+1.0–2.5 s. The warrior bends his right elbow and draws the hammer up and back toward his own right shoulder, away from the soldier. Show the gap widening. Keep the hammer solid and upright in the same hand. The soldier exhales as the iron clears his face. No strike or contact.
+
+2.5–3.6 s. The soldier turns toward the arena first. The warrior pivots beside him. Follow the turn at shoulder height. As the wet black fur passes close to the lens, conceal one clean cut in the dark shoulder. Keep the rain continuous. No dissolve or changing architecture.
+
+3.6–6.0 s. Look over their backs. Glide forward into the gap, leaving the red scarf at bottom left and black fur at bottom right. Settle on the exact end frame. The single bronze bell hangs still. Rain ripples through torch reflections. Banners tug in the wind. The fighting floor stays empty. Keep the empty throne beside the arch and the other seats cropped at the right edge.
+
+Only location sound. Steady rain, leather under tension, one soft armor creak, a boot in shallow water and the distant crowd. No dialogue, music, whoosh, bell strike, titles or fade.
 ~~~
 
 **Edit only**<br>
 Cut on “Now” at 34.00. Watch the two men, then see what they see. Do not show a point or a kneeling fighter. Save H_OUT facing the bell.
 
 **If it slips**<br>
-If the shoulder move is too ambitious, shorten the push and keep both shoulders as a frame. The lifted hammer and the shared eyeline matter most.
+If the wall starts to change shape, cut on the moving shoulder to the first clean arena frame. Preserve the widening gap beside the cheek and the shared eyeline.
 
 00:34.02–00:36.42  ·  Judge · off  ·  “Now the gods stand trial, too.”  —  Give “gods” the emphasis.
 
