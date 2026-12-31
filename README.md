@@ -6,6 +6,7 @@ A soldier asks to stay dead. When the gods condemn humanity for bringing him bac
 
 ## Start here
 
+- [Reels 2–4 visual references](output/season-1/references/fight-01/README.md) · [Ten PNGs and the continuity guide](output/season-1/references/fight-01) · [Fixed visual descriptions](output/season-1/references/fight-01/continuity.json)
 - **[Season 1 bible](output/season-1/bible/The-Last-Verdict-Season-1-Bible.md)** · [40-page PDF](output/season-1/bible/The-Last-Verdict-Season-1-Bible.pdf) · [Editable Word edition](output/season-1/bible/The-Last-Verdict-Season-1-Bible.docx)
 - [Spoiler-free bio and 34 captions](output/season-1/bible/Social-Captions.txt)
 - [Read the published prologue](output/episode-01/The-Last-Verdict-E01-V3.md) · [Download the V3 video](https://github.com/rubella2121/aivideo/releases/download/season-1-archive/The-Last-Verdict-E01-V3.mp4) · [English subtitles](output/episode-01/The-Last-Verdict-E01-V3.en.srt)
