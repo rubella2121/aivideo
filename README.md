@@ -6,10 +6,18 @@ A soldier asks to stay dead. When the gods condemn humanity for bringing him bac
 
 ## Start here
 
+- **[Season 1 bible](output/season-1/bible/The-Last-Verdict-Season-1-Bible.md)** · [40-page PDF](output/season-1/bible/The-Last-Verdict-Season-1-Bible.pdf) · [Editable Word edition](output/season-1/bible/The-Last-Verdict-Season-1-Bible.docx)
+- [Spoiler-free bio and 34 captions](output/season-1/bible/Social-Captions.txt)
 - [Read the published prologue](output/episode-01/The-Last-Verdict-E01-V3.md) · [Download the V3 video](https://github.com/rubella2121/aivideo/releases/download/season-1-archive/The-Last-Verdict-E01-V3.mp4) · [English subtitles](output/episode-01/The-Last-Verdict-E01-V3.en.srt)
+
+## Earlier planning files
+
 - [Season 1 story and results](film/verdict/Season-1.md) · [Editable Word overview](output/season-1/The-Last-Verdict-Season-1.docx)
 - [Reels 2–4 dialogue and action](film/verdict/Reels-02-04.md) · [Editable Word draft](output/season-1/Reels-02-to-04-Continuity-Draft.docx)
-- [Spoiler-free social captions](film/verdict/Season-1-captions.md)
+- [Earlier caption draft](film/verdict/Season-1-captions.md)
+
+## Downloads
+
 - [All media and source packs](https://github.com/rubella2121/aivideo/releases/tag/season-1-archive) · [Download index](MEDIA.md) · [SHA-256 checksums](SHA256SUMS)
 
 ## Production archive
@@ -22,9 +30,9 @@ A soldier asks to stay dead. When the gods condemn humanity for bringing him bac
 | [film/portraits](film/portraits/Model-guide.md) | Blender cast studies, textures, [Thor study](film/portraits/north-build.md) and [motion test](film/portraits/fall/README.md) |
 | [film/verdict](film/verdict/README.md) | Separate prologue experiment, assembly tools and a longer shot plan. The complete 96-second picture remains unfinished. |
 | [output/first-duel](output/first-duel) | Superseded two-reel draft and earlier tournament proposals |
-| [output/season-1](output/season-1) | Current season overview and first-duel files |
+| [output/season-1](output/season-1) | Season bible, overview and first-duel files |
 
-Use the current season outline when an earlier script, private matchup draft or production note differs. Files labelled private in the archive are writers’ notes with spoilers. This repository and the release files are public.
+The released V3 cut is the reference for Reel 1. For Reels 2–34, use the season bible when earlier drafts differ. Files labelled private in the archive are writers’ notes with spoilers. This repository and the release files are public.
 
 ## Working with assets
 
