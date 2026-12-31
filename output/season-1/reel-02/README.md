@@ -346,19 +346,16 @@ Three seals break under the Judge’s hand. On “Now”, cut back. The warrior 
 00:28–00:34  /  Veo 3.1 Lite  /  Generate 6s  /  Keep 6s
 
 **Image → G_SEALS.png**<br>
-Attach judge_ref.png
+Attach [F_OUT.png](F_OUT.png) alone.
 
 ~~~text
-Photorealistic live-action film still, real actor, real set, shot on ARRI Alexa 65, anamorphic lens, cinematic dark-fantasy realism, cold blue-grey storm light with warm bronze practical light, wet surfaces, rain in the air, natural film grain, realistic skin texture with pores and imperfections, shallow depth of field, no text, no watermark, no logo, no cartoon, no anime, no CGI look, no plastic skin.
+Use this exact frame as the only reference. Make one vertical 9:16 live-action film still, a close-up from the same side of the throne a few seconds later. Move the camera straight toward the three fingertips. Keep the same angle looking slightly down onto the wet, gold-veined black marble armrest.
 
-One vertical 9:16 photograph. Use each turnaround as the identity and wardrobe of ONE performer. The studio background and adjacent views stay outside the shot. Use the following details only for objects and body parts visible in this composition.
+The three round bronze seals now occupy most of the width across the middle of the image. All three circular rims fit inside the frame, with narrow gaps. Keep their exact spacing, perspective and engraved symbols from left to right — four-pointed star, three interlocking rings, nested angular squares. Preserve the same weathered hand, skin creases, nails and black cuff with bronze embroidery. The same three fingertips press the upper edges of the three discs, one fingertip per disc. Leave the symbols readable.
 
-The First Judge sits on a towering black marble throne in a heavy black robe edged with bronze embroidery. The deep hood conceals every facial feature. Three concentric bronze rings rise behind the hood. Three fingertips of one great bronze hand rest over three round seals, marked left to right with a four-pointed star, three interlocking circles and nested diamonds.
+This is the instant AFTER the pressure breaks the seals. A dark, sharp split runs across each engraved face all the way to the rim. Slightly bent edges catch a thin line of amber torchlight. The three heavy pieces still sit in place on the stone. One tiny bronze chip rests on the wet ledge. Show fine rain beads and cold reflections. The marble stays whole.
 
-This frame
-A low-angle 85 mm close view of the existing right armrest, with just the edge of the black embroidered sleeve and the same bronze fingers. One fingertip on each of three round bronze seals in the reference order. Radial hairline fractures split the three engraved faces and a single little sliver has fallen into the shallow water below. The three discs are still countable in their sockets. Warm fire glances off the wet cracked edges. Above, the interior of the hood stays absolutely black.
-
-no text, no subtitles, no watermark, no logo, no extra fingers, no deformed hands, no duplicate people, no morphing face, no plastic skin, no airbrushed face, no cartoon, no anime, no video-game graphics, no modern objects.
+Tight 85 mm close-up, all three seals sharp together. Only the original hand, sleeve, seals and armrest in view. The soldier, wire and hood are outside this close framing. Natural skin, real metal and stone. No extra hand, extra fingers, additional coins, glow, sparks, glass, letters or captions.
 ~~~
 
 Check   Three seals, visibly fractured, never glass, no extra hand. The change of law must read in a thumbnail.
