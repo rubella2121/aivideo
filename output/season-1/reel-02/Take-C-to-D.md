@@ -7,3 +7,9 @@ Take C runs from 06.00 to 09.00. The boot touches down near 06.96. The edit foll
 3. At 09.00 let the last ripple continue. Keep the shared frame once. The blue point should change location through a matched cut. If the bench melts out of the water, cut directly between the two blue highlights.
 
 At 09.50 the Soldier says “One spark escaped his hammer.” At 12.04 he adds “A dead man put it to work.” Add both during the edit.
+
+### Approved workshop still
+
+Use the Flow image with the hanging drop on the lower copper strand. That drop receives the blue reflection. The inventor works behind the right coil, keeping his face and the switch hidden. Look for the arc from the left winding to the motor casing, one rotation, and a soft mechanical tick after the narration.
+
+For Take E save the last sharp cable frame from the actual video as D_OUT. The black sheath in the lower left will briefly cover the lens on the way back to the court.
