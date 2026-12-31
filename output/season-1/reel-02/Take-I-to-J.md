@@ -19,3 +19,19 @@ In Flow choose Image, portrait 9:16, one output. Upload [the complete row](../re
 Check for eleven distinct backs, one empty at the viewer’s left and ten occupied. Keep all faces in shadow. If a seat goes missing, use only the full-row reference and ask Flow to extend the sky above and wet steps below while preserving the original row. Save the approved portrait as J_ROW.png.
 
 For the later video pass start on J_ROW.png. The camera continues right. The cut on “dawn” lets us step back far enough to reveal the whole gallery at once. Keep the first four seconds clear for the count. The rule “First knee to touch sand loses” belongs below the seats in the edit. On the Soldier’s “No,” a near marble pillar crosses the lens.
+
+## J · Approved starting frame · 47.00–55.00
+
+Use [J_ROW.png](J_ROW.png). The first draft had two vacant chairs. In this version the second chair holds a hooded figure, leaving only the far-left chair empty. Ten figures remain seated. Both ravens belong at the far right.
+
+Flow → Video → Frames. Veo 3.1 Lite, portrait 9:16, eight seconds, one output. Use J_ROW alone as Start. Leave End empty. Paste [the motion prompt](prompts/J-Video-from-row.txt). The cut from I to the wider row falls on “dawn.”
+
+| Reel time | Audio added during editing |
+| --- | --- |
+| 48.00–50.29 | Judge — “First knee to touch sand loses.” Keep the caption below the seats. |
+| 50.67–53.25 | Judge — “Soldier. Choose who fights for mankind.” |
+| 53.25–54.08 | Let the wind and rain recede. |
+| 54.08–54.50 | Soldier — “No.” |
+| 54.50–55.00 | Stay on moving marble. Save the last clean frame for K. |
+
+If the pillar clears too early, keep the last fully covered frame as the handoff. If any seat changes before the pillar arrives, flag the time for editing before spending more credits.
