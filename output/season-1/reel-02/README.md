@@ -364,20 +364,26 @@ Check   Three seals, visibly fractured, never glass, no extra hand. The change o
 Start  F_OUT.png   →   End  G_SEALS.png
 
 ~~~text
-Vertical 9:16, natural 24 fps cadence. One continuous live-action dark-fantasy shot. Use the supplied frame composition, real weight, skin texture and motivated light. Cold storm light, restrained bronze reflections, rain drifting down toward screen right, subtle natural grain. No titles, score, music, transition effects, automatic fade or cuts.
+Six seconds, 9:16 portrait, one continuous live-action camera move. Begin exactly on the wide reference. Finish on the supplied close-up. Cold rain, amber reflections, wet black marble.
 
-Continue in the same line of sight. The wrist lowers out of focus. Transfer focus to the Judge’s bronze fingers and travel straight in along the black stone armrest. Three heavy engraved round seals under three fingertips. One quiet hairline split at the start makes the man object. The fingers slowly bear down. In the final second all three bronze surfaces fracture with a short, heavy release. One sliver drops. Keep the metal thick and ductile, the robe heavy and the hood black. No flying glass or bright magic.
+0.00–2.00. The blurred cuff and wire lower out of frame. The camera moves forward and rises slightly, tilting down toward the Judge's hand. At 0.2 seconds a fingertip takes up pressure with a tiny metallic tick. The three seals remain visibly whole.
 
-Location sound only. Small metallic tick, rain on the ledge, pressure groan, one short low bronze fracture. No speech.
+2.00–4.80. Ease closer until all three discs fill the width together. Keep the same three fingertips planted, one per disc. Preserve the left-to-right symbols throughout — four-pointed star, interlocking rings, nested squares. The fingertips compress subtly. Water squeezes out from beneath them. The seals do not slide, spin or visibly split yet.
+
+4.80–5.25. The camera settles. The fingers press the last few millimetres. At 5.25 seconds the three bronze discs split in one sudden, heavy snap. A single tiny chip lands just below the gap between the middle and right discs. The marble stays intact.
+
+5.25–6.00. Hold the fractured pieces exactly as in the end frame. Keep the hand planted. Only rain and reflected firelight move.
+
+Location sound only. Fine rain, a faint early metal tick, restrained metal strain and one short dry crack. No speech, music, whoosh, glow, flying debris, camera shake, text or fade.
 ~~~
 
 **Edit only**<br>
-The Soldier objects at 28.32. Let the last crack land at 33.25. Drop the reverb before “Now”. Cut back to the two men as the verdict changes.
+The Soldier objects at 28.32. Break all three seals at 33.25. Drop the reverb before “Now”. Cut back to the two men as the verdict changes.
 
 **If it slips**<br>
 If the disc count drifts, let a single crack travel across the three seated seals. Preserve the original spacing and order.
 
-00:28.32–00:29.69  ·  Soldier · off  ·  “You said three duels.”  —  The first seal has just cracked.
+00:28.32–00:29.69  ·  Soldier · off  ·  “You said three duels.”  —  A small metal tick draws the Soldier’s attention. The seals still look whole.
 
 00:30.23–00:32.80  ·  Judge · off  ·  “Back then, only you stood accused.”  —  Calm. Hard consonants. No growl.
 

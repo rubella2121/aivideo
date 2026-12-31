@@ -71,7 +71,7 @@ Cut from the wheel to the moment the bell stopped the hammer. The Soldier is on 
 Three seals break under the Judge’s hand. On “Now”, cut back. The warrior lifts the hammer away. Both men turn to face the same throne. Move between their shoulders into the arena.
 
 **00:28.32 · Soldier · off**  “You said three duels.”<br>
-*The first seal has just cracked.*
+*A small metal tick draws the Soldier’s attention. The seals still look whole.*
 
 **00:30.23 · Judge · off**  “Back then, only you stood accused.”<br>
 *Calm. Hard consonants. No growl.*
