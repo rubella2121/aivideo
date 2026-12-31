@@ -16,8 +16,12 @@ The 15-second assembly uses the shared ripple once, holds the workshop for one e
 2. Attach [the warrior](../references/fight-01/thor_ref.png), [the Soldier](../references/fight-01/soldier_ref.png) and [the hammer](../references/fight-01/hammer_wire_ref.png) in that order. Paste [the still prompt](prompts/E-Pair-still.txt).
 3. Check the air between iron and cheek at phone size. The Soldier faces away on the left. The warrior’s lips must be visible on the right, eyes lowered. Save as E_PAIR.png.
 
-## After the image is approved · 15.00–22.00
+## Approved two-shot · 15.00–22.00
 
-Use [D_OUT](D_OUT.png), the original final frame of Take D, only in Video → Frames as Start. E_PAIR is End. The black sheath enters from the lower left. Let it cover the lens for the cut back to the arena. If the bench changes into armor in plain sight, cut during the darkest frame instead. Do not add a transition sound.
+Use the rain-court still as the **Start** frame in Video → Frames. Leave End empty. Choose Omni Flash 1.2, portrait 9:16, seven seconds, one output. If only eight seconds are available, keep the first seven. Paste [the performance prompt](prompts/E-Video.txt).
 
-At 15.90 the Soldier asks, “Who brought you back?” At 17.94 the warrior says, “My father.” Only those two words need visible lip sync. At 19.59 the Soldier asks, “Did he ask?” Drop the sound at 20.77. Hold on the lowered eyes. Save “No” for 22.43, after we leave his mouth.
+The braid, lamellar plates and ring match the shore. This angle shows a second bronze band on the hammer. Keep the head steady in this shot and preserve the original single-band master for future inserts.
+
+The workshop ends wide enough to see both coils. Keep [D_OUT](D_OUT.png) in the edit. Start the court rain six frames early at 14.75 and cut straight from the wheel to the hammer at 15.00. This keeps both locations distinct.
+
+At 15.90 the Soldier asks, “Who brought you back?” At 17.94 the warrior says, “My father.” Only those two words need visible lip sync. At 19.59 the Soldier asks, “Did he ask?” Add the Soldier in the edit. Drop the sound at 20.77. Save the last clean frame with the lowered eyes as E_OUT. Save “No” for 22.43, after we leave his mouth.

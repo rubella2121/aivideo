@@ -37,7 +37,7 @@ Hover a clip → More → Add to Scene. Arrange A through N in Scenebuilder and 
 | B · The blow | 00:03–00:06 | Omni Flash 1.2 | 3s / 3s | A_OUT.png | B_HIT.png |
 | C · The last footprint | 00:06–00:09 | Omni Flash 1.2 | 3s / 3s | C_NINE.png | Leave empty |
 | D · The hidden inventor | 00:09–00:15 | Veo 3.1 Lite | 6s / 6s | C_OUT.png | D_MOTOR.png |
-| E · The question | 00:15–00:22 | Omni Flash 1.2 | 7s / 7s | D_OUT.png | E_PAIR.png |
+| E · The question | 00:15–00:22 | Omni Flash 1.2 | 7s / 7s | E_PAIR.png | Leave empty |
 | F · The evidence | 00:22–00:28 | Omni Flash 1.2 | 6s / 6s | E_OUT.png | F_WIRE.png |
 | G · Three seals | 00:28–00:34 | Veo 3.1 Lite | 6s / 6s | F_OUT.png | G_SEALS.png |
 | H · The hammer lifts | 00:34–00:40 | Omni Flash 1.2 | 6s / 6s | H_RELEASE.png | H_ARCH.png |
@@ -57,7 +57,7 @@ All seven original beat boundaries use a shared saved frame. Four internal camer
 | A → B | 03 | A_OUT | Same moving sheet of water. First clear frame belongs to the shore. |
 | B → C | 06 | Cut | Downward hammer to descending heel. Carry the impact, skip the walk. |
 | C → D | 09 | C_OUT | One reflected point on wet black. Incoming spark stays in the same place. |
-| D → E | 15 | D_OUT | Frayed copper fills the lens. Dark insulation conceals the change of room. |
+| D → E | 15 | E_PAIR | Bring the court rain in six frames early. Cut directly from the brass wheel to the hammer at 15.00. |
 | E → F | 22 | E_OUT | Exact continuation at the end of the head shake. Follow the cuff. |
 | F → G | 28 | F_OUT | Same cuff against the dais. Focus passes from evidence to the Judge. |
 | G → H | 34 | Cut | Crack to both men hearing the decision. Match their upward eyelines. |
@@ -234,7 +234,7 @@ Reject a reveal of the face or a wheel that turns before contact. If the motor i
 
 ## 04 · Did he ask?
 
-Pass behind the lead and return to the moment the bell stopped the hammer. The Soldier is on the left, iron inches from his cheek. The warrior looks down. Let a full second go silent. Follow the Soldier’s right wrist up to the Judge.
+Cut from the wheel to the moment the bell stopped the hammer. The Soldier is on the left, iron inches from his cheek. The warrior looks down. Let a full second go silent. Follow the Soldier’s right wrist up to the Judge.
 
 ### Take E · The question
 
@@ -261,21 +261,25 @@ no text, no subtitles, no watermark, no logo, no extra fingers, no deformed hand
 Check   Exactly two men. Soldier looks up and right. The right hand owns the hammer. No contact and no floating head.
 
 **Video → Frames**<br>
-Start  D_OUT.png   →   End  E_PAIR.png
+Start  E_PAIR.png   →   End  Leave empty
 
 ~~~text
-Vertical 9:16, natural 24 fps cadence. One continuous live-action dark-fantasy shot. Use the supplied frame composition, real weight, skin texture and motivated light. Cold storm light, restrained bronze reflections, rain drifting down toward screen right, subtle natural grain. No titles, score, music, transition effects, automatic fade or cuts.
+Start exactly on the supplied portrait. Seven seconds, vertical 9:16, one continuous live-action shot at natural speed. Rain falls across a cold stone court. A flame flickers behind the men. Preserve their faces, clothes, the single wet beard braid, the iron hammer and the direction of the light.
 
-The first image is the same copper in the near foreground. Slide behind the black cable for a moment of complete soft occlusion. Clear it immediately onto the rain-soaked court, the interrupted confrontation in the end reference. The nearer man at left has his back to us. The copper-haired warrior at right holds the hammer completely still, close to the other man’s cheek. Listen to an unheard question. Around three seconds the warrior alone quietly says “My father.” His lips form just those words. As a second question lands he drops his gaze and makes a small, involuntary shake of the head. The camera edges closer to his eyes. No further speech. No one else enters.
+0–2.9 seconds. The dark-haired man on the left stays turned away. His shoulder rises with a breath. The copper-haired warrior on the right raises only his eyes to meet the other man's gaze. He listens. A slow, very slight camera push toward the warrior begins. Keep the hammer and both shoulders in frame.
 
-Location sound only. Rain on iron and one close leather creak. Only the specified two words, low male voice, restrained and human. Leave the other voice out.
+2.9–4.0 seconds. The warrior on the right alone says quietly in English, “My father.” Deep, natural, matter-of-fact. His lips close on the M, his lower lip touches his teeth on the F. His jaw moves beneath the beard. His mouth closes when the line ends.
+
+4.0–7.0 seconds. He holds eye contact through a second unheard question. At 5.75 seconds he swallows, looks down at the hammer and gives one tiny shake of his head. Hold that lowered gaze through the last frame. Rain runs off his hair. The camera settles.
+
+The warrior's right hand keeps the handle upright. Maintain the small gap between iron and cheek throughout. No strike, no contact, no arm lift, no turn toward camera. The man on the left stays silent. Only the two specified words, rain on iron and one soft leather creak. No other voices, music, titles, effects or fade.
 ~~~
 
 **Edit only**<br>
-Hide the workbench-to-court cut behind the lead. Soldier speaks from behind. At 20.77 drop the whole mix until 22.43. Stop on the lowered gaze. Save E_OUT.
+Start court rain at 14.75. Cut to E_PAIR at 15.00. Soldier speaks from behind. At 20.77 drop the whole mix until 22.43. Stop on the lowered gaze. Save E_OUT.
 
 **If it slips**<br>
-Check the gap between iron and skin. If the lab bleeds into the court, cut during the dark cable pass to a clean E_PAIR setup. Do not let the men blend.
+Keep the gap between iron and skin. Check the mouth at 17.94. End on the lowered eyes with both arms still.
 
 00:15.90–00:17.23  ·  Soldier · off  ·  “Who brought you back?”  —  Small voice, steady eyes.
 

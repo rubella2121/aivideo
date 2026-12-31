@@ -44,7 +44,7 @@ A glint on the water becomes a spark at the human gate. An unseen man closes a c
 
 *The Soldier stops looking at an enemy and recognizes a fellow conscript.*
 
-Pass behind the lead and return to the moment the bell stopped the hammer. The Soldier is on the left, iron inches from his cheek. The warrior looks down. Let a full second go silent. Follow the Soldier’s right wrist up to the Judge.
+Cut from the wheel to the moment the bell stopped the hammer. The Soldier is on the left, iron inches from his cheek. The warrior looks down. Let a full second go silent. Follow the Soldier’s right wrist up to the Judge.
 
 **00:15.90 · Soldier · off**  “Who brought you back?”<br>
 *Small voice, steady eyes.*
