@@ -11,6 +11,8 @@ Use [B_END.png](B_END.png) from the uploaded three-second take to match the leat
 | 06.00 | Hard cut to the right boot already falling. The trail behind it shows how much time has passed. |
 | 06.17–08.54 | Soldier, “Its venom gave him nine steps.” Let his breath fail on “nine.” |
 
-In Flow, choose Image, portrait 9:16. Use B_END as a visual reference and paste [the still prompt](prompts/C-Ninth-step-still.txt). Save the result as C_NINE. The camera is now in front of the warrior. Check that the right boot is raised, that the left one carries his weight and that the trail runs toward the surf. Count the planted print as step eight.
+### Take C in Flow
 
-Use C_NINE alone as the first frame of Take C. Leave its end open for the reflected spark. Interpolating from the full beach view would turn the time jump into a camera move and lose the missing steps.
+The [opening still](C_NINE.png) is ready. Select Video → Frames, portrait 9:16, Omni 1.2 Flash, three seconds and one output. Set C_NINE as Start, leave End empty and paste the [motion prompt](prompts/C-Video-from-boots.txt). Cut straight from Take B to this angle at 06.00. The camera now faces the warrior from inland.
+
+The planted boot on screen right carries step eight. The boot on screen left makes the final step. Let the hammer fall outside the frame so we hear it leave his hand. Add the Soldier in the edit. Mute all tracks for frames 64–71 of Take C (the last eight frames at 24 fps). Save the final clean frame of the trembling reflection as C_OUT for the workshop shot.
