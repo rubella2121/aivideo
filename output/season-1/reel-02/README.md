@@ -38,7 +38,7 @@ Hover a clip → More → Add to Scene. Arrange A through N in Scenebuilder and 
 | C · The last footprint | 00:06–00:09 | Omni Flash 1.2 | 3s / 3s | C_NINE.png | Leave empty |
 | D · The hidden inventor | 00:09–00:15 | Veo 3.1 Lite | 6s / 6s | C_OUT.png | D_MOTOR.png |
 | E · The question | 00:15–00:22 | Omni Flash 1.2 | 7s / 7s | E_PAIR.png | Leave empty |
-| F · The evidence | 00:22–00:28 | Omni Flash 1.2 | 6s / 6s | E_OUT.png | F_WIRE.png |
+| F · The evidence | 00:22–00:28 | Omni Flash 1.2 | 6s / 6s | F_WIRE.png | Leave empty |
 | G · Three seals | 00:28–00:34 | Veo 3.1 Lite | 6s / 6s | F_OUT.png | G_SEALS.png |
 | H · The hammer lifts | 00:34–00:40 | Omni Flash 1.2 | 6s / 6s | H_RELEASE.png | H_ARCH.png |
 | I · The stakes | 00:40–00:47 | Veo 3.1 Lite | 8s / 7s | H_OUT.png | Leave empty |
@@ -58,7 +58,7 @@ All seven original beat boundaries use a shared saved frame. Four internal camer
 | B → C | 06 | Cut | Downward hammer to descending heel. Carry the impact, skip the walk. |
 | C → D | 09 | C_OUT | One reflected point on wet black. Incoming spark stays in the same place. |
 | D → E | 15 | E_PAIR | Bring the court rain in six frames early. Cut directly from the brass wheel to the hammer at 15.00. |
-| E → F | 22 | E_OUT | Exact continuation at the end of the head shake. Follow the cuff. |
+| E → F | 22 | F_WIRE | Cut on the lowered gaze to the low wrist. Let the copper lift off the stone. |
 | F → G | 28 | F_OUT | Same cuff against the dais. Focus passes from evidence to the Judge. |
 | G → H | 34 | Cut | Crack to both men hearing the decision. Match their upward eyelines. |
 | H → I | 40 | H_OUT | Same central arch. Continue traveling between the same shoulders. |
@@ -303,7 +303,7 @@ The Unknown Soldier is a lean man in his early thirties with olive-brown skin, t
 The First Judge sits on a towering black marble throne in a heavy black robe edged with bronze embroidery. The deep hood conceals every facial feature. Three concentric bronze rings rise behind the hood. Three fingertips of one great bronze hand rest over three round seals, marked left to right with a four-pointed star, three interlocking circles and nested diamonds.
 
 This frame
-Continue the exchange at the same court. A low over-shoulder view. Only the left edge of the Soldier’s wet oxblood scarf and his raised anatomical RIGHT forearm enter the shot. His right cuff holds a cut black cable with splayed copper ends, sharp across lower center. His face is outside frame. Beyond the wrist, in soft focus in the upper middle of frame, the hooded Judge sits on the dais, fingertips touching the three intact round seals. The dark marble throne fills the distance. Rain travels down to screen right. No other person visible. Warm wet bronze against cold rain.
+Continue the exchange at the same court. A low over-shoulder view. The Soldier faces away at left in a wet oxblood scarf. His right forearm reaches diagonally down toward screen right. One short cut black cable hangs from the right cuff with its copper tips resting on the wet stone ledge. His face is outside frame. Beyond the wrist, in soft focus in the upper middle of frame, the hooded Judge sits on the dais, fingertips touching the three intact round seals. The dark marble throne fills the distance. Rain travels down to screen right. No other person visible. Warm wet bronze against cold rain.
 
 no text, no subtitles, no watermark, no logo, no extra fingers, no deformed hands, no duplicate people, no morphing face, no plastic skin, no airbrushed face, no cartoon, no anime, no video-game graphics, no modern objects.
 ~~~
@@ -311,25 +311,29 @@ no text, no subtitles, no watermark, no logo, no extra fingers, no deformed hand
 Check   The wire attaches to the right cuff. No jewelry or wire on a left wrist. Leave the Judge in the line of sight.
 
 **Video → Frames**<br>
-Start  E_OUT.png   →   End  F_WIRE.png
+Start  F_WIRE.png   →   End  Leave empty
 
 ~~~text
-Vertical 9:16, natural 24 fps cadence. One continuous live-action dark-fantasy shot. Use the supplied frame composition, real weight, skin texture and motivated light. Cold storm light, restrained bronze reflections, rain drifting down toward screen right, subtle natural grain. No titles, score, music, transition effects, automatic fade or cuts.
+Six seconds, portrait 9:16. Begin exactly on the supplied frame. One continuous live-action shot from behind the soldier's right shoulder. Cold rain, warm firelight on wet stone, natural movement.
 
-Continue the exact two-shot with the same camera height. The man in the oxblood scarf immediately brings up his anatomical RIGHT forearm. The sleeve crosses in front of the warrior’s mouth within the first third of a second. Follow that same arm as the man turns toward the high dais. Camera follows his cuff upward, staying on his back side. One severed black wire swings from it. Wet copper strands separate and settle, framed against the enormous hooded Judge already in the background. The other man stays still and leaves frame by reframing. No visible speaking mouths. Never change the wrist or join the cable.
+0–2 seconds. The soldier raises his right forearm from its low position until nearly level, presenting the cut wire to the seated Judge. His elbow bends slightly and his hand stays loose. The exposed copper tips peel off the wet ledge, shedding a few drops. The short black lead hangs from the same iron cuff and swings once under its own weight.
 
-Location sound only. One short exhale and the rattle of the iron cuff, a single wet cloth movement. No generated speech.
+2–4 seconds. He holds his wrist steady just below the three bronze discs in the picture. The wire settles. Keep the copper visible against the black marble. His face stays turned away. The camera creeps forward over his shoulder.
+
+4–6 seconds. Shift focus gently from the copper to the Judge's fingertips. The Judge inclines the hood a fraction toward the evidence. The hood remains pitch black inside. End with the cuff low in frame and all three separate bronze seals clearly visible, whole and unmoved under the same three fingers. Keep rain and fire moving.
+
+Only the two figures already in the image. No cuts, dialogue, music, text, magic, sparks, cracks or fade. Location sound only. Quiet rain, a small iron clink as the wire lifts, wet cloth and distant fire.
 ~~~
 
 **Edit only**<br>
-Lay Thor’s “No” over the turn as the camera leaves him. Hide his mouth behind the sleeve by 22.43. The earlier head shake supports the word. Leave a thin ribbon of wind beneath the accusation. Save F_OUT with all three seals still intact.
+Cut from the lowered gaze to F_WIRE at 22.00. Hold silence until Thor answers off camera at 22.43. Let the cuff sound follow his answer. Save F_OUT with all three seals intact.
 
 **If it slips**<br>
 The accused father stays absent. If the cuff moves to the wrong arm reject the take. Never mirror the whole image to fix a wrist.
 
 00:22.43–00:22.84  ·  Thor · off  ·  “No.”  —  A breath with a word in it. Stay on the wrist.
 
-00:22.91–00:25.81  ·  Soldier · off  ·  “You’d kill us for sending the dead to war.”  —  Turn away from the hammer towards the Judge.
+00:22.91–00:25.81  ·  Soldier · off  ·  “You’d kill us for sending the dead to war.”  —  Raise the cuff toward the Judge.
 
 00:26.03–00:27.86  ·  Soldier · off  ·  “What’s his father’s sentence?”  —  No shouting. Give “father’s” the weight.
 

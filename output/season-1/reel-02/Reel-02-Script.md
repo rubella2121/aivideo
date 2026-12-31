@@ -59,7 +59,7 @@ Cut from the wheel to the moment the bell stopped the hammer. The Soldier is on 
 *A breath with a word in it. Stay on the wrist.*
 
 **00:22.91 · Soldier · off**  “You’d kill us for sending the dead to war.”<br>
-*Turn away from the hammer towards the Judge.*
+*Raise the cuff toward the Judge.*
 
 **00:26.03 · Soldier · off**  “What’s his father’s sentence?”<br>
 *No shouting. Give “father’s” the weight.*
