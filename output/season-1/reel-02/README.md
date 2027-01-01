@@ -1,5 +1,7 @@
 # The Last Verdict · Reel 02
 
+**Flow update** · For shots L–N, use [the coin ending](Reel-02-Coin-Ending.md). It replaces the portrait and lip-sync shots in the earlier plan below.
+
 ## The God Who Answered
 
 78 seconds · 9:16 · 24 fps · 8 story beats · 14 camera takes

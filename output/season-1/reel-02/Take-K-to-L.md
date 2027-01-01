@@ -1,5 +1,7 @@
 # The right to say no
 
+**Flow update** · For shots L–N, use [the coin ending](Reel-02-Coin-Ending.md). It replaces the portrait and lip-sync shots in the earlier plan below.
+
 **K · 00:55–01:01 · 144 frames at 24 fps**
 
 Keep the full take. The wet marble clears to the left. The Soldier remains in the background, facing away. Mara advances past him. Her eyes dip to her hand just before she offers it. Let the viewer see the space between the two people.
