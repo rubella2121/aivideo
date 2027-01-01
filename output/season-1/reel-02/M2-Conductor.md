@@ -4,6 +4,10 @@
 
 The Conductor is the fictional inventor selected for this shot. Keep his silver temples, short beard, dark cravat and eight-point pin. Reuse this portrait for future shots of the character. The earlier inventor test is archived. The season roster stays unchanged.
 
+## Current cut
+
+The performance is in the 80-second edit. Use the [final frame choices and mix notes](Take-M2-to-Finish.md) for the recorded take. The targets below describe the original direction.
+
 ## Flow setup
 
 Choose Frames to Video, Veo 3.1 Lite, portrait 9:16, eight seconds and one output. Upload only the original portrait as the start frame. Leave the end frame empty. Paste the entire prompt.
