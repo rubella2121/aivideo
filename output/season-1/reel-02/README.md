@@ -1,6 +1,6 @@
 # The Last Verdict · Reel 02
 
-**Current edit** · [Through 70.33 seconds](Take-M1-to-N.md) · [80-second ending](Storm-Edit.md) · [Next Flow prompt](prompts/N-Storm.txt). The earlier timing below is archived.
+**Current edit** · [Through 70.33 seconds](Take-M1-to-N.md) · [80-second ending](Storm-Edit.md) · [Approved Version C · LEGACY at 00:44.300](Take-N-LEGACY.md). The earlier timing below is archived.
 
 ## The God Who Answered
 

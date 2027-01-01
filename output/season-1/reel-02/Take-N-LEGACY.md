@@ -2,11 +2,9 @@
 
 The new coin shot works. Use the rim click and the water kicked up at 2.64 seconds as the first impact. Cut while a strip of darkness still separates lightning and metal. Save contact for Reel 3.
 
-## Music comparison
+## Approved music · Version C
 
-All three private tests use the same 168 frames at 24 fps. A uses the passage starting at 02:23.150 in the supplied slowed recording of LEGACY. B starts at 00:17.025 and has an explicit lyric. Choose A for the clearer space after the challenge. The late vocal sounds distant as the camera returns to the coin. B puts a new voice in the foreground almost immediately. Music runs for 3.395 seconds, then drops out for the last approach. Preserve the source coin tick and rain.
-
-C starts at 00:44.300 to align the kick with the spray off the coin. The vocal lands over the eye and runs through the throne and hammer shots. It adds swagger, but the words compete with the challenge. Keep A as the preferred cue for the cliffhanger.
+Use 00:44.300–00:47.695 from the supplied LEGACY (Slowed Down) feat. PIXY recording. Start the kick on the coin splash at 01:15.750 in Reel 2, exactly 2.750 seconds into the private preview. Keep the rim click. End the music at 01:19.145 and let the rain and low rumble carry the last approach to black. Keep A and B as archived comparisons.
 
 ## Cut list
 

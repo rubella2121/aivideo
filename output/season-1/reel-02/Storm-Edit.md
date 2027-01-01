@@ -12,18 +12,8 @@ The review runs through 70.33 seconds. Use [the approved M1 cut and next setup](
 | 73.00–75.50 | Carry the metallic tick across the cut to [the coin between the coils](N_COILS.png). The spin slows. | “Now give me the storm.” End the voice on the cut. |
 | 75.50–75.75 | Six black frames. | Cut every track including rain. |
 
-## The four-second drop
+## Approved ending · Version C
 
-**LEGACY (Slowed Down) feat. PIXY** is the music selection. Aim for the first heavy beat at 75.75 s, frame 1818 counted from zero. This is a picture plan pending the exact audio. Adjust internal cuts to the recording while protecting the six silent frames and the final heartbeat. Leave the older instrumental out of this edit.
+Use the [approved seven-second cut list](Take-N-LEGACY.md) from 01:13.000. Align 00:44.300 of LEGACY (Slowed Down) feat. PIXY with the coin splash at 01:15.750, frame 1818 counted from zero. End the music at 01:19.145. Cut to black at 01:19.750 before the lightning reaches the rim.
 
-| Reel seconds | Frames | Picture target |
-| --- | ---: | --- |
-| 75.75–76.25 | 12 | The champion’s eyes, returning to the reveal angle. |
-| 76.25–76.75 | 12 | The two copper coils arc. |
-| 76.75–77.25 | 12 | Thor grips the hammer. |
-| 77.25–77.75 | 12 | Rainwater splits over the moving bronze track. |
-| 77.75–78.25 | 12 | A flash catches the row of watching gods. Keep the hoods dark. |
-| 78.25–79.75 | 36 | The coin snaps upright. A bolt closes the gap above the rim. Cut before contact. |
-| 79.75–80.00 | 6 | Black. One isolated heartbeat, then the end. Save the thunder for Reel 3. |
-
-The montage is a shot list. Source the inserts before the final conform. The heartbeat and voices are separate edit cues. The [subtitles](Storm-80.en.srt) finish before the blackout.
+The final heartbeat and voices are pending. The [subtitles](Storm-80.en.srt) finish before the first blackout.
