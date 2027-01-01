@@ -1,0 +1,48 @@
+[Script Info]
+Title: The Last Verdict | Fight 01 | The Tenth Step
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Verdict,Open Sans,68,&H00F2F8FF,&H00FFFFFF,&H330A0805,&H42030000,-1,0,0,0,100,100,0.2,0,1,2.25,3,5,45,45,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.04,0:00:02.25,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}They sent the dead\Nback to war.
+Dialogue: 0,0:00:02.38,0:00:03.83,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}That was our {\1c&H95D3FC&}crime.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:03.96,0:00:05.88,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}So why was Thor breathing?
+Dialogue: 0,0:00:06.08,0:00:08.25,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}He killed the World Serpent.
+Dialogue: 0,0:00:08.46,0:00:11.25,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Its venom gave him\N{\1c&H95D3FC&}nine steps.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:11.75,0:00:13.54,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}I heard a {\1c&H95D3FC&}tenth.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:14.46,0:00:15.92,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Who brought you back?
+Dialogue: 0,0:00:16.42,0:00:17.25,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}My father.
+Dialogue: 0,0:00:17.96,0:00:19.25,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Did he ask?
+Dialogue: 0,0:00:20.21,0:00:20.96,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}No.
+Dialogue: 0,0:00:21.12,0:00:23.96,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}If it’s a crime to\Nbring back the dead,
+Dialogue: 0,0:00:24.38,0:00:26.29,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}what’s his father’s sentence?
+Dialogue: 0,0:00:26.62,0:00:28.00,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}You said {\1c&H95D3FC&}three duels.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:28.25,0:00:30.88,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}When only mankind\Nstood accused.
+Dialogue: 0,0:00:31.08,0:00:33.62,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Now {\1c&H95D3FC&}heaven{\1c&HF2F8FF&}\Nstands trial, too.
+Dialogue: 0,0:00:36.50,0:00:37.88,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}{\1c&H95D3FC&}Eleven duels.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:38.04,0:00:40.12,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Win six, and humanity lives.
+Dialogue: 0,0:00:40.42,0:00:41.33,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Lose six…
+Dialogue: 0,0:00:41.54,0:00:42.62,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}At dawn,
+Dialogue: 0,0:00:42.71,0:00:44.83,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}every human heart {\1c&H95D3FC&}stops.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:45.17,0:00:47.58,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}First knee to touch\Nthe sand loses.
+Dialogue: 0,0:00:47.88,0:00:48.75,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Soldier.
+Dialogue: 0,0:00:48.83,0:00:50.62,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Choose who faces Thor.
+Dialogue: 0,0:00:51.04,0:00:51.62,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}No.
+Dialogue: 0,0:00:51.83,0:00:52.71,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Please.
+Dialogue: 0,0:00:53.00,0:00:54.75,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}Let me stay dead.
+Dialogue: 0,0:00:55.21,0:00:56.42,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}I won’t choose for him.
+Dialogue: 0,0:00:56.92,0:00:57.75,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}{\1c&H95D3FC&}I’ll ask.{\1c&HF2F8FF&}
+Dialogue: 0,0:00:58.00,0:01:00.42,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}When lightning struck,\Nwe saw a weapon.
+Dialogue: 0,0:01:00.79,0:01:04.08,Verdict,,0,0,0,,{\move(527,1433,527,1426,0,144)\blur0.68\fad(52,65)}One man saw a way\Nto {\1c&H95D3FC&}light the world.{\1c&HF2F8FF&}
+Dialogue: 0,0:01:04.33,0:01:05.67,Verdict,,0,0,0,,{\move(527,823,527,816,0,144)\blur0.68\fad(52,65)}Nikola Tesla.
+Dialogue: 0,0:01:05.92,0:01:07.50,Verdict,,0,0,0,,{\move(527,472,527,465,0,144)\blur0.68\fad(52,65)}Will you fight for us?
+Dialogue: 0,0:01:08.25,0:01:10.25,Verdict,,0,0,0,,{\move(527,472,527,465,0,144)\blur0.68\fad(52,65)}That was only a spark.
+Dialogue: 0,0:01:11.04,0:01:12.42,Verdict,,0,0,0,,{\move(527,1472,527,1465,0,144)\blur0.68\fad(52,65)}That was only a test.
+Dialogue: 0,0:01:13.54,0:01:15.42,Verdict,,0,0,0,,{\move(527,485,527,478,0,144)\blur0.68\fad(52,65)}Now give me {\1c&H95D3FC&}the storm.{\1c&HF2F8FF&}
