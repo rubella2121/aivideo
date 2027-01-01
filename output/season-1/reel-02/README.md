@@ -1,6 +1,6 @@
 # The Last Verdict · Reel 02
 
-**Flow update** · For shots L–N, use [the coin ending](Reel-02-Coin-Ending.md). It replaces the portrait and lip-sync shots in the earlier plan below.
+**Current edit** · Keep the first 68 seconds through the catch. Continue with [the coin release and four-second phonk drop](Storm-Edit.md) for the 80-second cut. The earlier timing below is archived.
 
 ## The God Who Answered
 
