@@ -4,7 +4,9 @@ The new coin shot works. Use the rim click and the water kicked up at 2.64 secon
 
 ## Music comparison
 
-Both private tests use the same 168 frames at 24 fps. A uses the passage starting at 02:23.150 in the supplied slowed recording of LEGACY. B starts at 00:17.025 and has an explicit lyric. Choose A for the clearer space after the challenge. The late vocal sounds distant as the camera returns to the coin. B puts a new voice in the foreground almost immediately. Music runs for 3.395 seconds, then drops out for the last approach. Preserve the source coin tick and rain.
+All three private tests use the same 168 frames at 24 fps. A uses the passage starting at 02:23.150 in the supplied slowed recording of LEGACY. B starts at 00:17.025 and has an explicit lyric. Choose A for the clearer space after the challenge. The late vocal sounds distant as the camera returns to the coin. B puts a new voice in the foreground almost immediately. Music runs for 3.395 seconds, then drops out for the last approach. Preserve the source coin tick and rain.
+
+C starts at 00:44.300 to align the kick with the spray off the coin. The vocal lands over the eye and runs through the throne and hammer shots. It adds swagger, but the words compete with the challenge. Keep A as the preferred cue for the cliffhanger.
 
 ## Cut list
 
