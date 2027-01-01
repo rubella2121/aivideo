@@ -20,4 +20,4 @@ Start on [L_OUT.png](L_OUT.png), the last source frame, number 167. Flow → Vid
 
 The audience learns the name in Reel 2. The voice enters on “Stop it?” at 01:10.54. Cut to black before impact. In Reel 3, finish the strike immediately, then give the audience a clear answer about who is standing at the gate within three seconds.
 
-[The Conductor](Conductor-study.png) is an optional original fictional inventor study. The eight-point pin echoes the coin, with a dark cravat, silver temples and short beard as continuity details. This is a separate design proposal. The historical character and the existing reference remain unchanged. Keep the study out of the current cut.
+**Updated casting for M2** · [The Conductor](Conductor-study.png) is the selected fictional inventor. Follow the [current M2 shot instructions](M2-Conductor.md) for the portrait, dialogue and timing. The release and reveal suggestions above document an earlier cut.
