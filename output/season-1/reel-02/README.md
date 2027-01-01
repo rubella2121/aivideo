@@ -1,6 +1,6 @@
 # The Last Verdict · Reel 02
 
-**Current edit** · Keep the first 68 seconds through the catch. Continue with [the coin release and four-second phonk drop](Storm-Edit.md) for the 80-second cut. The earlier timing below is archived.
+**Current edit** · [Through 70.33 seconds](Take-M1-to-N.md) · [80-second ending](Storm-Edit.md) · [Next Flow prompt](prompts/N-Storm.txt). The earlier timing below is archived.
 
 ## The God Who Answered
 
