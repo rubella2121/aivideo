@@ -22,3 +22,16 @@ M2 occupies frames 1688 through 1751 inclusive at 24 fps. Use a continuous verti
 ## Sound continuity
 
 The current private mix is Reel-02-Storm-Dialogue-C-Thor-Deep. Reuse the original Sound cast for both speakers. Thor’s new line uses the same low-frequency layer, stereo reflections and 2.2-second arena response as Reel 1. The source take was higher and faster, so this line uses a 1.212 duration multiplier with pitch following speed. Keep the onset at 0.39 seconds. The last consonant is softened to leave the coin click clear. Use this setting for this take only. The WAV from 2.88 seconds onward is identical to the previous Version C mix. The mix uses the existing rain, coin and iron recordings, the approved [Version C timing](Take-N-LEGACY.md) and the two-part heartbeat effect adapted from the first episode. The recording and source media stay private. The reveal performance and full episode mix remain open.
+
+## Rehearsing the close-up
+
+Play the private M2-cue.mp3 from the start while recording a continuous vertical take. Start looking down at the coin. When Thor finishes “spark,” bring the eyes up toward him, just above the lens on screen right. Keep the head still enough to see the eyes move. Let the warm edge light fall from screen left.
+
+| Playback time | Direction |
+| --- | --- |
+| 0.00–2.33 s | Roll early. Thor speaks over the falling coin. |
+| 2.33–3.06 s | The cut finds the eyes coming up. Let the gaze settle. |
+| 3.06–4.13 s | “That was only a test.” Speak quietly, as though the measurement came out exactly right. Keep the mouth visible. |
+| 4.13–5.00 s | Hold eye contact through the metal click. Keep rolling for an extra second. |
+
+M2-line.wav is the isolated voice, 48 kHz mono. Its first sample lines up with the first frame of the close-up at frame 1688. Keep the leading 0.73 seconds. The file ends exactly 64 frames later at the cut to the coin. Use this for sync only. The approved stereo mix carries the sound in the edit.
