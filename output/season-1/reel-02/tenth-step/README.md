@@ -45,4 +45,4 @@ The Soldier has a chance to send a dead man back to war. His own plea from the p
 | 060–107 | 93–140 | x 0, y 1050 |
 | 108–171 | 1688–1751 | x 0, y 1086 |
 
-The approved review file contains 1,920 frames. The encoded stereo mix measures −15.3 LUFS integrated with a −1.1 dBTP peak. New dialogue and source footage stay in the private edit workspace.
+The review file contains 1,920 frames. The encoded stereo mix measures −15.3 LUFS integrated with a −1.1 dBTP peak. New dialogue and source footage stay in the private edit workspace.
