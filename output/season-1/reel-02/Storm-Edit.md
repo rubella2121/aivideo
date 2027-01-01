@@ -16,4 +16,4 @@ The review runs through 70.33 seconds. Use [the approved M1 cut and next setup](
 
 Use the [approved seven-second cut list](Take-N-LEGACY.md) from 01:13.000. Align 00:44.300 of LEGACY (Slowed Down) feat. PIXY with the coin splash at 01:15.750, frame 1818 counted from zero. End the music at 01:19.145. Cut to black at 01:19.750 before the lightning reaches the rim.
 
-The final heartbeat and voices are pending. The [subtitles](Storm-80.en.srt) finish before the first blackout.
+The [12-second dialogue test](Reveal-Dialogue-C.md) includes both voices and the final heartbeat. The full mix is pending. The [subtitles](Storm-80.en.srt) finish before the first blackout.
